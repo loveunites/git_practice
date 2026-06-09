@@ -1,0 +1,48 @@
+Отчет тестирования
+Дата: 08-Jun-26 13:02:21.39
+
+[INFO] Pytest не найден. Пробую установить pytest...
+Collecting pytest
+  Downloading pytest-9.0.3-py3-none-any.whl.metadata (7.6 kB)
+Collecting colorama>=0.4 (from pytest)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting iniconfig>=1.0.1 (from pytest)
+  Downloading iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting packaging>=22 (from pytest)
+  Downloading packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.5 (from pytest)
+  Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting pygments>=2.7.2 (from pytest)
+  Downloading pygments-2.20.0-py3-none-any.whl.metadata (2.5 kB)
+Downloading pytest-9.0.3-py3-none-any.whl (375 kB)
+Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+Downloading packaging-26.2-py3-none-any.whl (100 kB)
+Downloading pygments-2.20.0-py3-none-any.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 4.0 MB/s  0:00:00
+Installing collected packages: pygments, pluggy, packaging, iniconfig, colorama, pytest
+
+Successfully installed colorama-0.4.6 iniconfig-2.3.0 packaging-26.2 pluggy-1.6.0 pygments-2.20.0 pytest-9.0.3
+
+[notice] A new release of pip is available: 25.2 -> 26.1.2
+[notice] To update, run: python.exe -m pip install --upgrade pip
+
+
+=================================== ERRORS ====================================
+________ ERROR collecting scripts/task_manager_app/tests/test_main.py _________
+ImportError while importing test module 'C:\Users\proda\OneDrive\Desktop\text_analize\scripts\task_manager_app\tests\test_main.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\AppData\Local\Programs\Python\Python314\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+scripts\task_manager_app\tests\test_main.py:1: in <module>
+    from src.main import add, format_task
+E   ImportError: cannot import name 'add' from 'src.main' (C:\Users\proda\OneDrive\Desktop\text_analize\src\main.py)
+=========================== short test summary info ===========================
+ERROR scripts/task_manager_app/tests/test_main.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.13s
+
+[FAIL] Есть ошибки в тестах.

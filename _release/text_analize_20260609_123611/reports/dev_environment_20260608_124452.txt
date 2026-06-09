@@ -1,0 +1,29 @@
+============================================
+ Отчет проверки окружения разработчика
+============================================
+Дата проверки: 08-Jun-26 12:44:52.20
+
+[OK] Python найден
+Python 3.14.0
+
+[OK] Pip найден
+pip 26.0.1 from C:\Users\proda\AppData\Local\Programs\Python\Python314\Lib\site-packages\pip (python 3.14)
+
+[OK] Git найден
+git version 2.54.0.windows.1
+
+[OK] Node.js найден
+v20.19.5
+
+[OK] NPM найден
+10.8.2
+
+[НЕТ] Docker не найден
+[OK] Visual Studio Code CLI найден
+1.122.0
+6a49527b96e326fe62fbdb56f60e16877c9aa724
+x64
+
+[НЕТ] Java не найден
+
+Проверка завершена.
